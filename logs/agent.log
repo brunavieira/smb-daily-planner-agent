@@ -1,0 +1,15 @@
+2025-11-25 15:08:35,262 - smb_daily_planner - INFO - Starting SMB Daily Planner Agent.
+2025-11-25 15:08:35,263 - smb_daily_planner - INFO - Gemini mode: ON
+2025-11-25 15:08:41,720 - smb_daily_planner - INFO - Generated daily plan:
+2025-11-25 15:31:58,051 - smb_daily_planner - INFO - Starting SMB Daily Planner Agent.
+2025-11-25 15:31:58,052 - smb_daily_planner - INFO - Gemini mode: ON
+2025-11-25 15:32:05,101 - smb_daily_planner - INFO - Generated daily plan:
+2025-11-25 15:37:06,030 - smb_daily_planner - INFO - Starting SMB Daily Planner Agent.
+2025-11-25 15:37:06,032 - smb_daily_planner - INFO - Gemini mode: ON
+2025-11-25 15:37:12,978 - smb_daily_planner - INFO - No previous plan found. This is the first saved plan.
+2025-11-25 15:37:12,982 - smb_daily_planner - INFO - Generated daily plan:
+2025-11-25 15:38:13,948 - smb_daily_planner - INFO - Starting SMB Daily Planner Agent.
+2025-11-25 15:38:13,949 - smb_daily_planner - INFO - Gemini mode: ON
+2025-11-25 15:38:22,710 - smb_daily_planner - INFO - Comparing plan to previous run from 2025-11-25T23:37:12.979478Z.
+2025-11-25 15:38:22,712 - smb_daily_planner - INFO - Plan changes since last run: {'priority_changes': [{'task': 'Review new website leads', 'old_priority': 2, 'new_priority': 1}], 'new_tasks': ['Follow up with key client A about the renewal', 'Review the new pricing deck'], 'removed_tasks': ['Follow up with key client A', 'Review new pricing deck']}
+2025-11-25 15:38:22,718 - smb_daily_planner - INFO - Generated daily plan:

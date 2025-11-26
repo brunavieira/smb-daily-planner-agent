@@ -1,0 +1,25 @@
+{
+  "created_at": "2025-11-25T23:38:22.716256Z",
+  "plan": [
+    {
+      "task": "Follow up with key client A about the renewal",
+      "priority": 1
+    },
+    {
+      "task": "Review new website leads",
+      "priority": 1
+    },
+    {
+      "task": "Review the new pricing deck",
+      "priority": 1
+    },
+    {
+      "task": "Prepare weekly sales report",
+      "priority": 1
+    },
+    {
+      "task": "Plan next month's promotion",
+      "priority": 2
+    }
+  ]
+}
