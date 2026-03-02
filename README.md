@@ -182,9 +182,6 @@ Ensures the app never breaks
 
 * `evaluation/simple_eval.py` scaffold included
 
-You already meet **5+ rubric features** (only 3 required).
-Very strong implementation score.
-
 ---
 
 # 🛠️ Setup Instructions
